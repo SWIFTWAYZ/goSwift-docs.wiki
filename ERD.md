@@ -34,3 +34,13 @@ All entities that represent a map/trip that a user can take.
 * Each province/state has one or more city(s) 
 * Each city have rates associated to it
 * One City have one or more suburb(s) 
+
+## Trip
+
+All entities related to trip
+
+![trip-erd](https://github.com/SWIFTWAYZ/goSwift-docs/blob/master/erd/images/erd-trip.bmp)
+
+* One or More users can share a trip.
+* One trip can have one or more rates.
+* Trip rates are calculated base on the city rate.
