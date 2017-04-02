@@ -1,5 +1,7 @@
 # Entity Relationship Diagrams 
 
+An ERD depicts entities, objects, events of interest, and the relationships among them. Relationships between entities are said to have “cardinality”, meaning how many instances of each entity* participate in the relationship.
+
 ## User
 
 All entities linked/related to the user entity.
