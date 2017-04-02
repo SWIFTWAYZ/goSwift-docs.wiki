@@ -11,6 +11,19 @@ All entities linked/related to the user entity.
 * User have an account and account have can have one or many transactions
 * User have one or many trips
 
+## Vehicle
+
+All entities related to vehicle
+
+![vehicle-erd](https://github.com/SWIFTWAYZ/goSwift-docs/blob/master/erd/images/erd-vehicle.bmp)
+
+* A vehicle owner is a system user.
+* A vehicle owner can be a driver.
+* Vehicle owner can have one or many vehicles.
+* A vehicle should have documents. 
+* Vehicle should have one driver.
+* Vehicle drive should have one or many documents 
+
 ## Map
 
 All entities that represent a map/trip that a user can take.
